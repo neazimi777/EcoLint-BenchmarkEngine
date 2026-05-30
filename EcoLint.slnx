@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/Analyzer/">
+    <Project Path="EcoLint.Analyzer/EcoLint.Analyzer.CodeFixes/EcoLint.Analyzer.CodeFixes.csproj" Id="fc99f219-ce24-4f82-b6f1-d296b0ec5fc2" />
+    <Project Path="EcoLint.Analyzer/EcoLint.Analyzer.Package/EcoLint.Analyzer.Package.csproj" Id="6278d975-a505-455b-96c5-a9b704862e30" />
+    <Project Path="EcoLint.Analyzer/EcoLint.Analyzer.Vsix/EcoLint.Analyzer.Vsix.csproj" Id="2f421e62-27ef-4543-adbf-56e4b56bdaf6" />
+    <Project Path="EcoLint.Analyzer/EcoLint.Analyzer/EcoLint.Analyzer.csproj" Id="4596078c-495e-4b17-9dc8-1eac9e5ff35a" />
+  </Folder>
+  <Folder Name="/Src/">
+    <Project Path="EcoLint.Benchmark/EcoLint.Benchmark.csproj" />
+    <Project Path="EcoLint.Infrastructure/EcoLint.Infrastructure.csproj" Id="e1b59c22-edd4-416e-9a24-e7b4f899895d" />
+  </Folder>
+  <Folder Name="/Src/Core/">
+    <Project Path="EcoLint.Domain/EcoLint.Domain.csproj" Id="05a23410-f6fc-4b8e-b4dd-0d60e275278c" />
+    <Project Path="EcoLint.DomainService/EcoLint.DomainService.csproj" Id="86b5ddd2-d9e6-44c7-8017-cb5bc292c117" />
+  </Folder>
+  <Project Path="EcoLint.Tests/EcoLint.Tests.csproj" Id="54d204b7-8915-4ee4-bbe4-f74ddbf571b8" />
+</Solution>

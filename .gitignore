@@ -1,0 +1,36 @@
+## Core dotnet Build Outputs
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+bld/
+
+## Visual Studio Tracking & User Files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Rider & JetBrains IDEs
+.idea/
+*.sln.imbackup
+
+## VS Code Workspace Settings
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+## Telemetry & Generated Benchmarks Reports
+*.csv
+*.log
+EcoLint_Telemetry_Results.csv
+
+## OS Generated Files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
